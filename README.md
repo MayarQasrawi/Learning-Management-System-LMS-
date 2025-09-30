@@ -29,8 +29,6 @@ lms_project/
 │   ├── settings/
 │   │   ├── base.py
 │   │   ├── development.py
-│   │   ├── production.py
-│   │   └── testing.py
 │   ├── urls.py
 │   ├── wsgi.py
 │   └── asgi.py
