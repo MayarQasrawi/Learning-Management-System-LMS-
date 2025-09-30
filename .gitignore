@@ -1,0 +1,37 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environment
+venv/
+env/
+lms_env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Static files
+/static/
+/staticfiles/
+
+# Media files (in production, these would be on S3)
+/media/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/

@@ -1,0 +1,11 @@
+from rest_framework.routers import DefaultRouter
+from django.urls import path, include
+from .views import ReviewViewSet
+
+router = DefaultRouter()
+router.register(r"courses/(?P<course_id>\d+)/reviews", ReviewViewSet, basename="course-reviews")
+router.register(r"reviews", ReviewViewSet, basename="reviews")
+
+urlpatterns = [
+    path("", include(router.urls)),
+]
